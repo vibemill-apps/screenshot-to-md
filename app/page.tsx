@@ -31,7 +31,7 @@ export default function Home() {
   }, []);
 
   return (
-    <main className="min-h-screen bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-100 font-sans antialiased">
+    <main className="min-h-screen bg-white dark:bg-gray-1050 text-gray-900 dark:text-gray-100 font-sans antialiased">
       <div className="max-w-3xl mx-auto px-4 py-8">
         {/* Header */}
         <header className="mb-8 text-center">
